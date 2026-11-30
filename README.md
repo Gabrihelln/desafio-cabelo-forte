@@ -8,5 +8,5 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 3. Clique em **Deploy**. Cada push na branch `main` publica de novo sozinho.
 
 ## Pendências antes de anunciar
-- **Checkout:** cole a URL HTTPS em `CHECKOUT_URL`, no começo do `site.js`. Todos os botões de compra passam a usar esse link e repassam as UTMs do anúncio.
+- **Checkout:** o link do checkout (Wiapy) fica em `CHECKOUT_URL`, no começo do `site.js`. Todos os botões de compra usam esse link e repassam as UTMs do anúncio.
 - **Meta Pixel:** no `<head>` do `index.html`, troque `SEU_PIXEL_ID` (2 lugares) e tire os comentários `<!--` e `-->` do bloco.

@@ -1,5 +1,5 @@
 // Link do checkout: troque aqui e todos os botões de compra (com data-checkout) passam a usar o novo endereço.
-const CHECKOUT_URL = ""; // PENDENTE: colar a URL HTTPS do checkout
+const CHECKOUT_URL = "https://pay.wiapy.com/3Iw6p8OT4z"; // Checkout Wiapy
 
 // Repassa ao checkout os parâmetros que vieram do anúncio (UTMs, fbclid etc.) para não perder o rastreamento.
 if (CHECKOUT_URL.startsWith("https://")) {
