@@ -19,3 +19,10 @@ function atualizar() {
 addEventListener("scroll", atualizar, {passive: true});
 addEventListener("resize", atualizar);
 atualizar();
+
+// Meta Pixel: avisa o Meta quando a pessoa clica em qualquer botão de compra.
+document.querySelectorAll("a[data-checkout]").forEach(link => {
+  link.addEventListener("click", () => {
+    if (window.fbq) fbq("track", "InitiateCheckout", {value: 27.00, currency: "BRL", content_name: "Desafio Cabelo Forte em 14 Dias"});
+  });
+});
